@@ -3,6 +3,11 @@
   display: none;
 }
 
+// Keep the theme's extra space on wide screens outside the navigation.
+@include mq(lg) {
+  .side-bar { width: $nav-width; }
+}
+
 .site-title {
   gap: $sp-3;
   font-weight: 650;

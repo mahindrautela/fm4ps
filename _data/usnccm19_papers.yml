@@ -1,0 +1,34 @@
+- id: morph
+  title: "MORPH: PDE Foundation Models with Arbitrary Data Modality"
+  authors: M. Rautela et al.
+  venue: TMLR
+  year: 2026
+  url: https://arxiv.org/abs/2509.21670v4
+
+- id: sensoformer
+  title: "SensOFormer: Foundation Models for Particle Accelerators"
+  authors: M. Rautela and A. Scheinker
+  venue: NeurIPS
+  year: 2026
+  url: https://arxiv.org/abs/2611.02031
+
+- id: control
+  title: Physics Foundation Models for Efficient Control of Fluid Flows
+  authors: M. Rautela et al.
+  venue: ML4PS
+  year: 2026
+  url: https://arxiv.org/abs/2610.15173
+
+- id: inverse
+  title: PDE foundation model-accelerated inverse estimation of system parameters in inertial confinement fusion
+  authors: M. Rautela et al.
+  venue: IEEE IPDPS
+  year: 2026
+  url: https://arxiv.org/abs/2603.04606
+
+- id: transfer
+  title: Out-of-distribution transfer of PDE foundation models to material dynamics under extreme loading
+  authors: M. Rautela et al.
+  venue: ICLR AI&PDE Workshop
+  year: 2026
+  url: https://arxiv.org/abs/2603.04354

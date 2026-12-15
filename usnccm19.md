@@ -52,22 +52,13 @@ The session order and suggested readings are provisional. USNCCM19 has not publi
 
 | Session | Slides | Colab | Readings |
 |:--------|:------:|:-----:|:---------|
+| **Foundation models**<br>What defines a foundation model and how to design one for physical systems. | - | - | - |
 | **Model fundamentals**<br>Transformers, diffusion models, and flow matching for scientific machine learning. | - | - | - |
 | **MORPH and SensOFormer**<br>Architectures for partial differential equations and accelerator sensor data. | - | - | [MORPH][morph]<br>[SensOFormer][sensoformer] |
 | **Pretraining and adaptation**<br>Distributed training, parallelism, supervised and physics-informed fine-tuning, reinforcement learning, and low-rank adaptation (LoRA). | - | - | [Inverse estimation][inverse]<br>[Model transfer][transfer] |
 | **Hands-on demonstrations**<br>Run and fine-tune models on data from fluid dynamics, fracture mechanics, and particle accelerators. | - | - | [Flow control][control] |
 {: .sessions }
 
-## Related publications
-
-1. M. Rautela et al. [MORPH: PDE Foundation Models with Arbitrary Data Modality][morph]. *TMLR*, 2026.
-2. M. Rautela and A. Scheinker. [SensOFormer: Foundation Models for Particle Accelerators][sensoformer]. *NeurIPS*, 2026.
-3. M. Rautela et al. [Physics Foundation Models for Efficient Control of Fluid Flows][control]. *ML4PS*, 2026.
-4. M. Rautela et al. [PDE foundation model-accelerated inverse estimation of system parameters in inertial confinement fusion][inverse]. *IEEE IPDPS*, 2026.
-5. M. Rautela et al. [Out-of-distribution transfer of PDE foundation models to material dynamics under extreme loading][transfer]. *ICLR AI&PDE Workshop*, 2026.
-
-[morph]: https://arxiv.org/abs/2509.21670v4
-[sensoformer]: https://arxiv.org/abs/2611.02031
-[control]: https://arxiv.org/abs/2610.15173
-[inverse]: https://arxiv.org/abs/2603.04606
-[transfer]: https://arxiv.org/abs/2603.04354
+{% for paper in site.data.usnccm19_papers %}
+[{{ paper.id }}]: {{ paper.url }}
+{% endfor %}
