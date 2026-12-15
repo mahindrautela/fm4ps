@@ -11,7 +11,6 @@
 .site-title {
   gap: $sp-3;
   font-weight: 650;
-  color: $link-color;
 }
 
 .main-content {
@@ -23,7 +22,7 @@
 
   .course-label {
     margin-bottom: 0;
-    color: $link-color;
+    color: $lanl-ultramarine;
     font-weight: 600;
   }
 
@@ -40,7 +39,7 @@
   }
 
   .offering {
-    border-left: 3px solid $link-color;
+    border-left: 3px solid $lanl-ultramarine;
     padding-left: $sp-4;
 
     h3, p { margin: $sp-1 0; }

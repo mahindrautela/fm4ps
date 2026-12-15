@@ -1,8 +1,11 @@
-$body-heading-color: #142e46;
-$body-text-color: #33495b;
-$link-color: #006b78;
-$sidebar-color: #f3f7f8;
-$border-color: #d8e3e7;
+// LANL Design & Brand Guidelines, p. 20, and the LANL web palette.
+$lanl-ultramarine: #000f7e;
+$body-heading-color: $lanl-ultramarine;
+$body-text-color: #292c30;
+$link-color: #0070c1;
+$sidebar-color: #f4fafe;
+$feedback-color: #e7e8f6;
+$border-color: #cdd1e2;
 
 $nav-width: 13.5rem;
 $nav-width-md: $nav-width;
