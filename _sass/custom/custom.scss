@@ -1,51 +1,86 @@
-// Just the Class dependencies
-@import 'card';
-
-// Just the Class styles
-@import 'announcement';
-@import 'module';
-@import 'schedule';
-@import 'staffer';
-
-// Overrides
-code {
-  font-size: 14px;
-  padding: 0.2em 0.4em;
-  border: none;
+// With search and auxiliary links disabled, the theme's header is empty.
+#main-header {
+  display: none;
 }
 
-iframe {
-  max-width: 100%;
-}
-
-details {
-  @extend .mb-4;
-}
-
-summary {
-  @extend .btn, .btn-outline;
-
-  width: 100%;
+.site-title {
+  gap: $sp-3;
+  font-weight: 650;
+  color: $link-color;
 }
 
 .main-content {
-  dl {
-    display: block;
-    grid-template-columns: none;
+  h1 {
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
   }
 
-  dt {
-    font-weight: bold;
-    text-align: start;
-
-    &::after {
-      content: normal;
-    }
+  .course-label {
+    margin-bottom: 0;
+    color: $link-color;
+    font-weight: 600;
   }
 
-  dd {
-    + dt {
-      margin-top: 1em;
+  .course-poster {
+    float: right;
+    width: 26%;
+    max-width: 10rem;
+    margin: 0 0 $sp-2 $sp-4;
+    font-size: 0.875rem;
+    text-align: center;
+    text-decoration: underline;
+
+    img { border: $border $border-color; }
+  }
+
+  .offering {
+    border-left: 3px solid $link-color;
+    padding-left: $sp-4;
+
+    h3, p { margin: $sp-1 0; }
+    h3 { margin-top: $sp-4; }
+  }
+
+  dl { grid-template-columns: max-content 1fr; }
+  dt { text-align: left; font-weight: 600; }
+  dt::after { content: none; }
+}
+
+.sessions {
+  th, td { min-width: 0; }
+  th { background: $sidebar-color; }
+  td:first-child { width: 60%; }
+  strong { color: $body-heading-color; }
+}
+
+// Keep each session and its materials together on narrow screens.
+@media (max-width: 36rem) {
+  .sessions {
+    thead {
+      position: absolute;
+      clip-path: inset(50%);
     }
+
+    tr {
+      display: grid;
+      grid-template-columns: 1fr 1fr 2fr;
+    }
+
+    td {
+      font-size: 1rem !important;
+      border-left: 0;
+    }
+
+    td:first-child {
+      grid-column: 1 / -1;
+      width: auto;
+      background: $sidebar-color;
+    }
+
+    td::before { display: block; font-weight: 600; }
+    td:nth-child(2)::before { content: "Slides"; }
+    td:nth-child(3)::before { content: "Colab"; }
+    td:nth-child(4)::before { content: "Readings"; }
   }
 }
