@@ -9,6 +9,7 @@ course_title: Foundation Models for Physical Systems
 course_date: 2027-07-25
 location: Pasadena Convention Center, Pasadena, California
 image: /assets/images/usnccm19-sc01.png
+course_plan: /assets/usnccm19/course-plan.docx
 description: A USNCCM19 short course with Mahindra Rautela on pretraining and adapting foundation models for physical systems.
 ---
 
@@ -48,17 +49,33 @@ Fee
 
 ## Planned sessions
 
-The session order and suggested readings are provisional. USNCCM19 has not published session times.
+The lecture order is provisional. USNCCM19 has not published session times.
+<a href="{{ page.course_plan | relative_url }}" download>Download the course plan (Word)</a>
 
-| Session | Slides | Colab | Readings |
-|:--------|:------:|:-----:|:---------|
-| **Foundation models**<br>What defines a foundation model and how to design one for physical systems. | - | - | - |
-| **Model fundamentals**<br>Transformers, diffusion models, and flow matching for scientific machine learning. | - | - | - |
-| **MORPH and SensOFormer**<br>Architectures for partial differential equations and accelerator sensor data. | - | - | [MORPH][morph]<br>[SensOFormer][sensoformer] |
-| **Pretraining and adaptation**<br>Distributed training, parallelism, supervised and physics-informed fine-tuning, reinforcement learning, and low-rank adaptation (LoRA). | - | - | [Inverse estimation][inverse]<br>[Model transfer][transfer] |
-| **Hands-on demonstrations**<br>Run and fine-tune models on data from fluid dynamics, fracture mechanics, and particle accelerators. | - | - | [Flow control][control] |
-{: .sessions }
-
-{% for paper in site.data.usnccm19_papers %}
-[{{ paper.id }}]: {{ paper.url }}
-{% endfor %}
+<table class="sessions" aria-labelledby="planned-sessions">
+  <thead>
+    <tr>
+      <th scope="col">Lecture</th>
+      <th scope="col">Slides</th>
+      <th scope="col">Colab</th>
+      <th scope="col">Readings</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for lecture in site.data.usnccm19_plan %}
+    <tr>
+      <td>
+        <strong>{{ forloop.index }}. {{ lecture.title | escape }}</strong><br>
+        {{ lecture.topics | join: " · " | escape }}
+      </td>
+      <td>{% if lecture.slides %}<a href="{{ lecture.slides | escape }}">Slides</a>{% else %}-{% endif %}</td>
+      <td>{% if lecture.colab %}<a href="{{ lecture.colab | escape }}">Colab</a>{% else %}-{% endif %}</td>
+      <td>
+        {% for paper in lecture.readings %}
+        <a href="{{ paper.url | escape }}">{{ paper.label | escape }}</a>{% unless forloop.last %}<br>{% endunless %}
+        {% else %}-{% endfor %}
+      </td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>

@@ -1,0 +1,39 @@
+name: Sync USNCCM19 course plan
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - assets/usnccm19/course-plan.docx
+      - _scripts/sync_course_plan.py
+      - _data/usnccm19_plan.json
+      - .github/workflows/course-plan.yml
+
+concurrency: usnccm19-course-plan
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+      - run: python3 _scripts/sync_course_plan.py
+      - name: Publish changed lecture data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- _data/usnccm19_plan.json
+          if git diff --cached --quiet; then
+            echo "The table already matches the Word document."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync USNCCM19 lectures from course-plan.docx"
+          git push origin HEAD:main
+          # A push made with GITHUB_TOKEN does not trigger branch-based Pages.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

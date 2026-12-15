@@ -1,0 +1,158 @@
+[
+  {
+    "title": "Introduction to foundation models",
+    "topics": [
+      "What are foundation models and why build them?",
+      "GPT-2",
+      "Scaling laws for foundation models"
+    ],
+    "readings": [
+      {
+        "label": "Foundation models",
+        "url": "https://arxiv.org/pdf/2108.07258"
+      },
+      {
+        "label": "GPT-2",
+        "url": "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf"
+      },
+      {
+        "label": "Scaling laws",
+        "url": "https://arxiv.org/pdf/2001.08361"
+      }
+    ]
+  },
+  {
+    "title": "Model introductions",
+    "topics": [
+      "Self-attention",
+      "Vision transformers (ViT)",
+      "Denoising diffusion models (DDPM)",
+      "Flow matching"
+    ],
+    "readings": [
+      {
+        "label": "Attention Is All You Need",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf"
+      },
+      {
+        "label": "Vision Transformer",
+        "url": "https://arxiv.org/pdf/2010.11929"
+      },
+      {
+        "label": "DDPM",
+        "url": "https://arxiv.org/pdf/2006.11239"
+      },
+      {
+        "label": "Flow matching",
+        "url": "https://arxiv.org/pdf/2210.02747"
+      }
+    ]
+  },
+  {
+    "title": "Pretraining physics foundation models",
+    "topics": [
+      "MORPH for physical systems",
+      "SensOFormer for particle accelerators",
+      "Poseidon, DPOT and PDE-Transformer architectures"
+    ],
+    "readings": [
+      {
+        "label": "MORPH",
+        "url": "https://arxiv.org/pdf/2509.21670v4"
+      },
+      {
+        "label": "SensOFormer",
+        "url": "https://arxiv.org/pdf/2611.02031"
+      },
+      {
+        "label": "Poseidon",
+        "url": "https://arxiv.org/pdf/2405.19101"
+      },
+      {
+        "label": "DPOT",
+        "url": "https://arxiv.org/pdf/2403.03542"
+      },
+      {
+        "label": "PDE-Transformer",
+        "url": "https://arxiv.org/pdf/2505.24717"
+      }
+    ]
+  },
+  {
+    "title": "Test-time scaling and reasoning with foundation models",
+    "topics": [
+      "Diffusion and flow matching for PDEs with PDE-CARMA",
+      "Reward models for deterministic operators"
+    ],
+    "readings": [
+      {
+        "label": "PDE-CARMA",
+        "url": "https://raw.githubusercontent.com/lanl/pde-carma/main/docs/assets/PDE-CARMA.pdf"
+      },
+      {
+        "label": "Reward models",
+        "url": "https://arxiv.org/pdf/2509.02846"
+      }
+    ]
+  },
+  {
+    "title": "Post-training with supervised fine-tuning",
+    "topics": [
+      "LoRA",
+      "Fine-tuning MORPH",
+      "Explosive dynamics and fracture mechanics",
+      "Structural health monitoring of composites",
+      "Estimating composite material properties",
+      "Reconstructing atmospheric flows from sparse sensors",
+      "Fine-tuning SensOFormer for fault identification at CEBAF",
+      "Physics-informed fine-tuning",
+      "Distillation of PDE foundation models"
+    ],
+    "readings": [
+      {
+        "label": "LoRA",
+        "url": "https://arxiv.org/pdf/2106.09685"
+      },
+      {
+        "label": "MORPH",
+        "url": "https://arxiv.org/pdf/2509.21670v4"
+      },
+      {
+        "label": "SensOFormer",
+        "url": "https://arxiv.org/pdf/2611.02031"
+      },
+      {
+        "label": "Physics-informed fine-tuning",
+        "url": "https://arxiv.org/pdf/2603.15431"
+      },
+      {
+        "label": "Distillation",
+        "url": "https://arxiv.org/pdf/2608.11937"
+      }
+    ]
+  },
+  {
+    "title": "Post-training with reinforcement learning",
+    "topics": [
+      "Controlling fluid flow with MORPH"
+    ],
+    "readings": [
+      {
+        "label": "Fluid flow control",
+        "url": "https://arxiv.org/pdf/2610.15173"
+      }
+    ]
+  },
+  {
+    "title": "Inverse design of materials for explosive dynamics using agentic AI",
+    "topics": [
+      "Introduction to URSA for scientific design"
+    ],
+    "readings": [
+      {
+        "label": "URSA",
+        "url": "https://arxiv.org/pdf/2506.22653"
+      }
+    ]
+  }
+]
