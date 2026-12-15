@@ -60,13 +60,13 @@ The session order and suggested readings are provisional. USNCCM19 has not publi
 
 ## Related publications
 
-1. M. Rautela et al. [MORPH: Shape-agnostic PDE Foundation Models][morph]. *TMLR*, 2026.
+1. M. Rautela et al. [MORPH: PDE Foundation Models with Arbitrary Data Modality][morph]. *TMLR*, 2026.
 2. M. Rautela and A. Scheinker. [SensOFormer: Foundation Models for Particle Accelerators][sensoformer]. *NeurIPS*, 2026.
 3. M. Rautela et al. [Physics Foundation Models for Efficient Control of Fluid Flows][control]. *ML4PS*, 2026.
 4. M. Rautela et al. [PDE foundation model-accelerated inverse estimation of system parameters in inertial confinement fusion][inverse]. *IEEE IPDPS*, 2026.
 5. M. Rautela et al. [Out-of-distribution transfer of PDE foundation models to material dynamics under extreme loading][transfer]. *ICLR AI&PDE Workshop*, 2026.
 
-[morph]: https://arxiv.org/abs/2509.21670v1
+[morph]: https://arxiv.org/abs/2509.21670v4
 [sensoformer]: https://arxiv.org/abs/2611.02031
 [control]: https://arxiv.org/abs/2610.15173
 [inverse]: https://arxiv.org/abs/2603.04606
